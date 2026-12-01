@@ -9,7 +9,7 @@ updates:
       - "serfriz"
   # Check for Docker image updates
   - package-ecosystem: "docker"
-    directory: "/caddy-cloudflare"
+    directory: "/caddy-duckdns-ddns-crowdsec-geoip-security"
     schedule:
       interval: "daily"
     assignees:
